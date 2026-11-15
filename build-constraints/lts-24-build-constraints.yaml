@@ -3601,7 +3601,7 @@ packages:
         - sum-type-boilerplate < 0
 
     "Iñaki García Etxebarria <garetxe@gmail.com> @garetxe":
-        - haskell-gi ^>= 0.26.17
+        - haskell-gi == 0.26.19
         - haskell-gi-base ^>= 0.26.9
         - gi-atk ^>= 2.0.28
         - gi-cairo ^>= 1.0.30

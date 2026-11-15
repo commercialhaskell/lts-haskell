@@ -3601,44 +3601,44 @@ packages:
         - sum-type-boilerplate < 0
 
     "Iñaki García Etxebarria <garetxe@gmail.com> @garetxe":
-        - haskell-gi ^>= 0.26.17
+        - haskell-gi == 0.26.19
         - haskell-gi-base ^>= 0.26.9
-        - gi-atk ^>= 2.0.28
-        - gi-cairo ^>= 1.0.30
-        - gi-dbusmenu ^>= 0.4.14
-        - gi-dbusmenugtk3 ^>= 0.4.16
+        - gi-atk == 2.0.28
+        - gi-cairo == 1.0.30
+        - gi-dbusmenu == 0.4.14
+        - gi-dbusmenugtk3 == 0.4.16
         - gi-gdk ^>= 4.0.10
-        - gi-gdk3 ^>= 3.0.30
-        - gi-gdk4 ^>= 4.0.10
-        - gi-gdkpixbuf ^>= 2.0.32
+        - gi-gdk3 == 3.0.30
+        - gi-gdk4 == 4.0.10
+        - gi-gdkpixbuf == 2.0.32
         - gi-gdkx11 ^>= 4.0.9
-        - gi-gdkx113 ^>= 3.0.17
-        - gi-gdkx114 ^>= 4.0.9
-        - gi-gio ^>= 2.0.38
-        - gi-glib ^>= 2.0.30
-        - gi-gobject ^>= 2.0.31
-        - gi-graphene ^>= 1.0.8
-        - gi-gsk ^>= 4.0.9
+        - gi-gdkx113 == 3.0.17
+        - gi-gdkx114 == 4.0.9
+        - gi-gio == 2.0.38
+        - gi-glib == 2.0.30
+        - gi-gobject == 2.0.31
+        - gi-graphene == 1.0.8
+        - gi-gsk == 4.0.9
         - gi-gtk ^>= 4.0.12
-        - gi-gtk3 ^>= 3.0.44
-        - gi-gtk4 ^>= 4.0.12
+        - gi-gtk3 == 3.0.44
+        - gi-gtk4 == 4.0.12
         - gi-gtk-hs < 0
-        - gi-gmodule ^>= 2.0.6
-        - gi-pango ^>= 1.0.30
-        - gi-xlib ^>= 2.0.14
-        - gi-harfbuzz ^>= 0.0.10
+        - gi-gmodule == 2.0.6
+        - gi-pango == 1.0.31
+        - gi-xlib == 2.0.14
+        - gi-harfbuzz == 0.0.10
         - gi-gtksource ^>= 5.0.2
         - gi-gtksource3 < 0 # needs Ubuntu package in image
-        - gi-gtksource5 ^>= 5.0.2
+        - gi-gtksource5 == 5.0.2
         - gi-javascriptcore ^>= 6.0.5
         - gi-javascriptcore4 < 0 # Did not find a GI repository for JavaScriptCore-4.0
-        - gi-javascriptcore6 ^>= 6.0.5
-        - gi-vte ^>= 2.91.35
+        - gi-javascriptcore6 == 6.0.5
+        - gi-vte == 2.91.35
         - gi-webkit2 < 0 # needs Ubuntu package in image
-        - gi-freetype2 ^>= 2.0.5
+        - gi-freetype2 == 2.0.5
         - gi-soup ^>= 3.0.4
         - gi-soup2 < 0 # Did not find a GI repository for Soup-2.4
-        - gi-soup3 ^>= 3.0.5
+        - gi-soup3 == 3.0.5
 
     "Brandon Simmons <brandon.m.simmons@gmail.com> @jberryman":
         - directory-tree ^>= 0.12.1

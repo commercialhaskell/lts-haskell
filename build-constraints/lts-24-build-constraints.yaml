@@ -4394,7 +4394,7 @@ packages:
         - sydtest-autodocodec ^>= 0.0.0.0
         - sydtest-discover ^>= 0.0.0.4
         - sydtest-hedgehog ^>= 0.4.0.0
-        - sydtest-hedis ^>= 0.0.0.0
+        - sydtest-hedis ^>= 0.0.0.0 && < 0.0.0.1
         - sydtest-hspec ^>= 0.4.0.4
         - sydtest-mongo ^>= 0.2.0.0
         - sydtest-persistent ^>= 0.1.0.0
@@ -5606,7 +5606,7 @@ packages:
         - ghc-byteorder ^>= 4.11.0.0.10
         - ghc-compact ^>= 0.1.0.0
         - ghc-events ^>= 0.20.0.0
-        - ghc-paths ^>= 0.1.0.12
+        - ghc-paths ^>= 0.1.0.12 && < 0.1.0.13
         - ghc-prof < 0
         - ghcjs-dom-jsaddle ^>= 0.9.9.0
         - git-lfs ^>= 1.2.5

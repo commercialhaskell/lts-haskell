@@ -6741,6 +6741,7 @@ expected-test-failures:
     - ihaskell # https://github.com/gibiansky/IHaskell/issues/551
     - kdt # 0.2.6 https://github.com/giogadi/kdt/issues/7
     - lapack
+    - linear-geo # floating point rounding https://github.com/TravisWhitaker/linear-geo/issues/3
     - massiv-serialise
     - math-functions # https://github.com/bos/math-functions/issues/25
     - mltool # https://github.com/Alexander-Ignatyev/mltool/issues/1

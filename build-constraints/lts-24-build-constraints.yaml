@@ -2003,6 +2003,7 @@ packages:
     "Abhinav Gupta <mail@abhinavg.net> @abhinav":
         - farmhash < 0
         - pinch ^>= 0.5.2.0
+        - pinch-core ^>= 0.1
         - sandman < 0 # 0.2.0.1 compile fail (Cabal 3)
 
     "Adam C. Foltzer <acfoltzer@galois.com> @acfoltzer":

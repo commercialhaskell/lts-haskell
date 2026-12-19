@@ -6020,7 +6020,6 @@ packages:
         - uglymemo ^>= 0.1.0.1
         - unbounded-delays ^>= 0.1.1.1
         - unfoldable ^>= 1.1
-        - unicode-collation ^>= 0.1.3.7
         - unicode-data-names ^>= 0.7.0
         - unicode-data-scripts ^>= 0.7.0
         - universe ^>= 1.2.3
@@ -8105,6 +8104,7 @@ expected-test-failures:
     - text-icu # 0.8.0.5 https://github.com/haskell/text-icu/issues/103
     - threads-supervisor # https://github.com/adinapoli/threads-supervisor/issues/33
     - tree-diff # 0.3.4 https://github.com/haskellari/tree-diff/issues/79
+    - unicode-collation # 0.1.3.7 https://github.com/jgm/unicode-collation/issues/21
     - wreq
 
     # Requires running servers, accounts, or a specific environment.

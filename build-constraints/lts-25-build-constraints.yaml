@@ -1748,6 +1748,7 @@ packages:
 
     "Iustin Pop <iustin@k1024.org> @iustin":
         - prefix-units ^>= 0.3.0.1
+        - weighted-lru-cache ^>= 0.1.0.1
 
     "Alexander Thiemann <mail@athiemann.net> @agrafix":
         - Spock < 0

@@ -342,7 +342,7 @@ packages:
         - langchain-hs-mcp ^>= 0.0.6.2
         - langchain-hs-ollama ^>= 0.0.6.2
         - langchain-hs-openai ^>= 0.0.6.2
-        - ollama-haskell ^>= 0.4.3.0
+        - ollama-haskell ^>= 0.4.3.0 && < 0.4.4
 
     "Matthew Kline <matt@bitbashing.io> @mrkline":
         - hoare ^>= 0.2.0.0
